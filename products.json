@@ -1,74 +1,146 @@
 [
  {
   "id": "KIVORA-001",
-  "name": "Organisateur de tiroirs",
-  "price": 1990,
-  "desc": "Gardez vos tiroirs ordonnés et retrouvez vos petits objets facilement.",
+  "name": "Torchon en lin et coton – Olivier",
+  "price": 2200,
+  "desc": "Un torchon doux, orné d’une branche d’olivier peinte à l’aquarelle.",
   "image": "",
   "cat": "home",
-  "deal": 1590,
-  "long": "Retrouvez facilement vos petits objets grâce à un rangement pensé pour garder vos tiroirs ordonnés.",
+  "deal": 1800,
+  "long": "Mélange de lin et de coton, il s’assouplit à chaque lavage. Notre branche d’olivier, dessinée à l’aquarelle, est imprimée à la commande sur un fond écru.",
   "points": [
-   "Permet de séparer les accessoires du quotidien",
-   "Une solution simple pour mieux organiser la maison"
-  ]
+   "Lin et coton, 45 × 70 cm",
+   "Dessin original KIVORA",
+   "Lavable en machine à 40 °"
+  ],
+  "lead": "Imprimé à la commande · expédié sous 5 à 8 jours ouvrés"
  },
  {
   "id": "KIVORA-002",
-  "name": "Organisateur de câbles",
-  "price": 1290,
-  "desc": "Moins de câbles qui traînent sur votre bureau ou votre espace multimédia.",
+  "name": "Bougie parfumée – Olivier",
+  "price": 3200,
+  "desc": "Une bougie végétale dans un pot de grès, aux notes fraîches de feuille d’olivier.",
   "image": "",
-  "cat": "essentials",
-  "long": "Gardez les câbles de votre bureau ou de votre espace multimédia mieux rangés et faciles à retrouver.",
+  "cat": "home",
+  "deal": 2700,
+  "long": "Coulée en petite série dans un pot de grès que l’on peut garder et réutiliser. Sa cire végétale brûle lentement et diffuse un parfum frais, sans être entêtant.",
   "points": [
-   "Aide à limiter les câbles qui traînent",
-   "Pratique près d’un bureau ou d’une table de chevet",
-   "Format compact, facile à intégrer à un espace de travail"
-  ]
+   "Cire végétale, mèche en coton",
+   "Pot en grès réutilisable, 180 g",
+   "Environ 40 heures de combustion"
+  ],
+  "lead": "Coulée à la commande · expédiée sous 4 à 6 jours ouvrés"
  },
  {
   "id": "KIVORA-003",
-  "name": "Rouleau anti-poils réutilisable",
-  "price": 1690,
-  "desc": "Retirez les poils des textiles compatibles, sans rouleaux jetables.",
+  "name": "Vase soliflore en verre – Sauge",
+  "price": 2600,
+  "desc": "Un petit vase en verre teinté pour une seule tige, un seul geste.",
   "image": "",
-  "cat": "everyday",
-  "deal": 1290,
-  "long": "Un accessoire pratique pour retirer les poils présents sur certains textiles de la maison.",
+  "cat": "home",
+  "deal": 2200,
+  "long": "Dans un verre légèrement teinté de vert sauge, il met en valeur une tige de saison. Il se pose aussi bien sur une table de chevet que sur un rebord de fenêtre.",
   "points": [
-   "À utiliser sur les surfaces compatibles indiquées par le fabricant",
-   "Alternative réutilisable aux rouleaux adhésifs jetables, selon le modèle",
-   "Utile pour l’entretien des canapés, plaids et vêtements adaptés"
-  ]
+   "Verre teinté, hauteur 14 cm",
+   "Pour une ou deux tiges",
+   "Fait main : chaque pièce est légèrement unique"
+  ],
+  "lead": "Préparé à la commande · expédié sous 5 à 10 jours ouvrés"
  },
  {
   "id": "KIVORA-004",
-  "name": "Organisateur de voyage",
-  "price": 1990,
-  "desc": "Rangez vêtements et accessoires par catégorie dans votre valise.",
+  "name": "Coffret de trois thés – Les trois jardins",
+  "price": 2800,
+  "desc": "Trois petites boîtes de thé et d’infusion, une pour chaque jardin.",
   "image": "",
   "cat": "everyday",
-  "long": "Rangez plus facilement vos affaires et séparez vos effets personnels dans votre valise ou votre sac.",
+  "deal": 2400,
+  "long": "Un thé vert à la fleur de cerisier, une infusion à la feuille d’olivier et une infusion menthe-tilleul. À garder pour soi ou à offrir, en attendant la demi-tasse.",
   "points": [
-   "Aide à organiser vêtements et accessoires",
-   "Utile pour les déplacements et les vacances",
-   "Permet de regrouper les affaires par catégorie"
-  ]
+   "3 boîtes en métal de 30 g",
+   "Un thé vert et deux infusions",
+   "Préparé en petite série"
+  ],
+  "lead": "Préparé à la commande · expédié sous 3 à 5 jours ouvrés"
  },
  {
   "id": "KIVORA-005",
-  "name": "Support réglable pour ordinateur portable",
-  "price": 2490,
-  "desc": "Libérez de la place sur votre bureau et adaptez la position de l’écran.",
+  "name": "Carnet cousu – Cerisier",
+  "price": 1800,
+  "desc": "Un carnet à couverture aquarelle, pour les idées et les petites listes.",
+  "image": "",
+  "cat": "everyday",
+  "deal": 1500,
+  "long": "Sa reliure cousue lui permet de s’ouvrir bien à plat. Le papier ivoire se prête au stylo comme au crayon, et la couverture reprend notre branche de cerisier.",
+  "points": [
+   "Format A5, 96 pages",
+   "Papier ivoire 100 g/m²",
+   "Reliure cousue, s’ouvre à plat"
+  ],
+  "lead": "Imprimé à la commande · expédié sous 5 à 8 jours ouvrés"
+ },
+ {
+  "id": "KIVORA-006",
+  "name": "Tote bag en coton – Cerisier",
+  "price": 2400,
+  "desc": "Un grand sac en coton épais, orné de fleurs de cerisier à l’aquarelle.",
+  "image": "",
+  "cat": "everyday",
+  "deal": 2000,
+  "long": "Solide et souple, il porte les courses, les livres et le déjeuner. Le dessin est imprimé à la commande, sur un coton épais qui tient bien.",
+  "points": [
+   "Coton épais 280 g/m²",
+   "Anses longues, 38 × 42 cm",
+   "Lavable en machine à 30 °"
+  ],
+  "lead": "Imprimé à la commande · expédié sous 5 à 8 jours ouvrés"
+ },
+ {
+  "id": "KIVORA-007",
+  "name": "Savon en pain – Eucalyptus",
+  "price": 1200,
+  "desc": "Un savon doux au parfum frais d’eucalyptus, pour tous les jours.",
   "image": "",
   "cat": "essentials",
-  "deal": 1990,
-  "long": "Organisez votre espace de travail avec un support pour ordinateur portable, à choisir selon les dimensions et le poids acceptés par le fabricant.",
+  "deal": 1000,
+  "long": "Un pain de 100 g saponifié à froid, à la mousse douce et crémeuse. Posé sur une coupelle et laissé à sécher entre deux usages, il dure longtemps.",
   "points": [
-   "Aide à libérer de la place sur le bureau",
-   "Permet d’adapter la position de l’ordinateur selon le modèle",
-   "Convient aux espaces de travail à domicile ou d’étude"
-  ]
+   "100 g, saponifié à froid",
+   "Huiles végétales, parfum d’eucalyptus",
+   "À laisser sécher pour qu’il dure"
+  ],
+  "lead": "Préparé à la commande · expédié sous 3 à 5 jours ouvrés"
+ },
+ {
+  "id": "KIVORA-008",
+  "name": "Cotons démaquillants lavables – Lin",
+  "price": 1900,
+  "desc": "Sept disques en lin doux, à laver et à réutiliser.",
+  "image": "",
+  "cat": "essentials",
+  "deal": 1600,
+  "long": "Un geste simple pour jeter un peu moins. Le lin est doux pour la peau et sèche vite. Un petit filet de lavage est fourni.",
+  "points": [
+   "7 disques en lin, 8 cm",
+   "Filet de lavage inclus",
+   "Lavables en machine à 40 °"
+  ],
+  "lead": "Imprimé à la commande · expédié sous 5 à 8 jours ouvrés"
+ },
+ {
+  "id": "KIVORA-009",
+  "name": "Sels de bain – Eucalyptus",
+  "price": 1900,
+  "desc": "Un bocal de sels pour un bain lent, aux notes d’eucalyptus.",
+  "image": "",
+  "cat": "essentials",
+  "deal": 1600,
+  "long": "Des sels à verser sous l’eau chaude, dans un bocal en verre qui trouvera sa place dans la salle de bain. Pour finir la journée tranquillement.",
+  "points": [
+   "Bocal en verre, 250 g",
+   "Parfum d’eucalyptus",
+   "Environ 5 bains"
+  ],
+  "lead": "Préparé à la commande · expédié sous 3 à 5 jours ouvrés"
  }
 ]
