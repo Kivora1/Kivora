@@ -18,15 +18,17 @@ export async function onRequestPost({ request, env }) {
 
     const p = new URLSearchParams();
     p.set('mode', 'payment');
-    p.set('success_url', origin + '/success.html');
+    p.set('success_url', origin + '/success.html?session_id={CHECKOUT_SESSION_ID}');
     p.set('cancel_url', origin + '/');
     ['FR', 'BE', 'CH', 'LU', 'DE', 'ES', 'IT'].forEach((c, i) => p.set(`shipping_address_collection[allowed_countries][${i}]`, c));
     p.set('shipping_options[0][shipping_rate_data][type]', 'fixed_amount');
-    p.set('shipping_options[0][shipping_rate_data][display_name]', 'Livraison standard');
-    p.set('shipping_options[0][shipping_rate_data][fixed_amount][amount]', '490');
     p.set('shipping_options[0][shipping_rate_data][fixed_amount][currency]', 'eur');
 
     const deal = dealOf(products);
+    const sub = items.reduce((t, it) => { const pr = products.find(x => x.id === it.id); const q = Number(it.qty); return pr && Number.isInteger(q) ? t + q * (deal && deal.id === pr.id ? pr.deal : pr.price) : t; }, 0);
+    const free = sub >= 6000; // livraison offerte dès 60 €
+    p.set('shipping_options[0][shipping_rate_data][display_name]', free ? 'Livraison offerte' : 'Livraison standard');
+    p.set('shipping_options[0][shipping_rate_data][fixed_amount][amount]', free ? '0' : '490');
     items.forEach((it, i) => {
       const prod = products.find(x => x.id === it.id);
       const qty = Number(it.qty);
