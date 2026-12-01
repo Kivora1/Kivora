@@ -18,7 +18,7 @@ export async function onRequestPost({ request, env }) {
 
     const p = new URLSearchParams();
     p.set('mode', 'payment');
-    p.set('success_url', origin + '/success.html?session_id={CHECKOUT_SESSION_ID}');
+    p.set('success_url', origin + '/success.html');
     p.set('cancel_url', origin + '/');
     ['FR', 'BE', 'CH', 'LU', 'DE', 'ES', 'IT'].forEach((c, i) => p.set(`shipping_address_collection[allowed_countries][${i}]`, c));
     p.set('shipping_options[0][shipping_rate_data][type]', 'fixed_amount');
