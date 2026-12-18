@@ -32,8 +32,9 @@ h1 circle{mix-blend-mode:multiply;opacity:.85}
 .in{position:relative;max-width:420px;margin:0 auto}
 .eb{font-size:.7rem;letter-spacing:.32em;color:var(--i2)}
 h2{margin:8px 0 12px;font:300 clamp(2.1rem,3.4vw,3.2rem)/1.1 var(--serif);letter-spacing:.02em}
-.slo{display:inline-block;margin:0 0 14px;padding:2.5px 0;background:#f2c230;border-top:1.2px solid #2c332f;border-bottom:1.2px solid #2c332f;transform:rotate(-1.2deg);transform-origin:0 50%;clip-path:polygon(0 0,100% 0,calc(100% - 8px) 50%,100% 100%,0 100%,8px 50%)}
-.slo span{display:block;background:rgba(255,253,247,.88);color:#2c332f;font:italic .78rem/1.3 var(--serif);padding:4px 24px}
+.slo{display:inline-flex;align-items:center;gap:10px;max-width:100%;margin:0 0 16px;padding:7px 22px 7px 16px;background:linear-gradient(180deg,rgba(255,255,255,.28),rgba(255,255,255,0) 45%),repeating-linear-gradient(115deg,rgba(255,255,255,.14) 0 2px,transparent 2px 6px),rgba(243,197,58,.68);transform:rotate(-1.4deg);transform-origin:0 50%;mix-blend-mode:multiply;clip-path:polygon(0 4%,1.2% 0,2.2% 9%,1% 22%,2.4% 38%,.8% 55%,2% 72%,.6% 88%,1.6% 100%,98.4% 100%,99.4% 86%,98% 70%,99.6% 52%,98.2% 36%,99.5% 20%,98.4% 6%,100% 0)}
+.slo span{display:block;text-wrap:balance;background:none;color:#3b3220;font:italic .8rem/1.3 var(--serif);padding:0}
+.sp{display:block;flex:none;width:44px;height:18px;font-style:normal}
 .cap{margin:0 0 30px;font:italic 1.02rem var(--serif);color:var(--mut)}
 .mk{margin:10px 0 16px;font:italic .92rem var(--serif);color:var(--i2)}
 .grid{display:grid;gap:22px}
@@ -384,9 +385,14 @@ function bindBar(){
   $('pr').oninput=function(){S.max=+this.value;S.lim=12;$('pv').textContent=S.max<MAXE?'jusqu’à '+S.max+' €':'sans limite';growVine();draw()};
   $('so').onchange=function(){S.sort=this.value;S.lim=12;draw()};
   $('ftog').onclick=function(){var o=$('fpan').hidden;$('fpan').hidden=!o;this.setAttribute('aria-expanded',o?'true':'false')}}
+function sprig(k,m){var c=function(v){return m?'currentColor':v},o='',i,a,x,y;
+if(k==='home'){o='<path d="M2 12C14 11 30 8 42 5" stroke="'+c('#8a8f7a')+'" stroke-width="1.1" fill="none" stroke-linecap="round"/>';[[8,11.3],[17,10.2],[26,8.9],[35,6.6]].forEach(function(p,j){[-38,34].forEach(function(r,n){o+='<path transform="translate('+p[0]+' '+p[1]+') rotate('+r+')" d="M0 0C3-2.4 7-2.4 9.5 0C7 2.4 3 2.4 0 0Z" fill="'+c(['#7e8f78','#5f7380','#94a08a'][(j+n)%3])+'"/>'})})}
+else if(k==='everyday'){o='<path d="M2 13C14 12 28 9 42 6" stroke="'+c('#8d7466')+'" stroke-width="1.1" fill="none" stroke-linecap="round"/>';[[9,11.4],[22,8.6],[35,5.6]].forEach(function(p,j){for(a=0;a<5;a++){x=p[0]+2.4*Math.cos((a*72-90)*Math.PI/180);y=p[1]-1.4+2.4*Math.sin((a*72-90)*Math.PI/180);o+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="2" fill="'+c(j%2?'#f0c3b0':'#e9b9a2')+'"/>'}});o+='<path transform="translate(14 12) rotate(40)" d="M0 0C2-2 5-2 7 0C5 2 2 2 0 0Z" fill="'+c('#9fb394')+'"/>'}
+else{o='<path d="M2 11C14 10 28 8 42 6" stroke="'+c('#7d8f9c')+'" stroke-width="1.1" fill="none" stroke-linecap="round"/>';[[8,10.2],[16,9.2],[25,7.9],[34,6.4]].forEach(function(p,j){o+='<ellipse cx="'+p[0]+'" cy="'+(p[1]-4)+'" rx="2.7" ry="3" fill="'+c(['#8ea6bf','#a9bfd3','#7f98b3'][j%3])+'"/><ellipse cx="'+p[0]+'" cy="'+(p[1]+3.4)+'" rx="2.7" ry="3" fill="'+c(['#a9bfd3','#7f98b3','#8ea6bf'][j%3])+'"/>'})}
+return'<svg viewBox="0 0 44 18" width="44" height="18" aria-hidden="true">'+o+'</svg>'}
 function colsHTML(){return SECS.map(function(s,i){
     var all=products.filter(function(p){return p.cat===s[0]}),items=all.slice(0,3);
-    return '<section class="sec" data-cat="'+s[0]+'" id="'+s[0]+'"><div class="art art-'+s[0]+'" aria-hidden="true">'+ART[s[0]]+'</div><div class="in"><span class="eb">0'+(i+1)+'</span><h2>'+s[1]+'</h2><div class="slo"><span>'+s[3]+'</span></div><p class="cap">'+s[2]+'</p><div class="grid">'+items.map(card).join('')+'</div>'+(all.length>3?'<button class="more" onclick="goSec(\''+s[0]+'\')">Voir les '+all.length+' articles '+s[1]+' →</button>':'')+'</div></section>'}).join('')}
+    return '<section class="sec" data-cat="'+s[0]+'" id="'+s[0]+'"><div class="art art-'+s[0]+'" aria-hidden="true">'+ART[s[0]]+'</div><div class="in"><span class="eb">0'+(i+1)+'</span><h2>'+s[1]+'</h2><div class="slo"><i class="sp">'+sprig(s[0],0)+'</i><span>'+s[3]+'</span></div><p class="cap">'+s[2]+'</p><div class="grid">'+items.map(card).join('')+'</div>'+(all.length>3?'<button class="more" onclick="goSec(\''+s[0]+'\')">Voir les '+all.length+' articles '+s[1]+' →</button>':'')+'</div></section>'}).join('')}
 var EMPTY='<div class="empty"><svg viewBox="-24 -70 48 76" width="40" style="color:#a9c4b0;display:block;margin:0 auto 10px"><use href="#lf" transform="rotate(18)"/></svg>Aucun article ne correspond pour l’instant.<br>Essayez un autre mot, ou élargissez le prix.</div>';
 function resHTML(){
   var r=filtered(),n=r.length,t=S.sec==='all'?'Résultats':SECS.filter(function(s){return s[0]===S.sec})[0][1];
